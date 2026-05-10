@@ -35,8 +35,11 @@ Al arrancar se cargan automáticamente 10 inmuebles y 10 agentes de prueba.
 | /altaAgente | Formulario para añadir un agente |
 
 ## Capturas
+<img width="886" height="528" alt="image" src="https://github.com/user-attachments/assets/cc444395-1f98-4385-9eb6-c46dc1e1e517" />
+<img width="886" height="524" alt="image" src="https://github.com/user-attachments/assets/82e6fdee-197c-4eb9-ad2d-ae798eb090f1" />
+<img width="886" height="522" alt="image" src="https://github.com/user-attachments/assets/b9a91192-fc63-4bb3-bc91-69a91a00a2c1" />
+<img width="886" height="522" alt="image" src="https://github.com/user-attachments/assets/e9921631-a438-43a3-96fd-13ddcc657dc4" />
 
-<img width="1919" height="1199" alt="mysql" src="https://github.com/user-attachments/assets/856136f6-9852-4cb7-ab9e-92b148ca2c52" />
-<img width="1917" height="1134" alt="agentes" src="https://github.com/user-attachments/assets/f1f184e9-8809-4410-9383-a46d0e053c05" />
-<img width="1919" height="1144" alt="inmuebles" src="https://github.com/user-attachments/assets/82897846-2dee-4770-b573-7e2356431dd9" />
-<img width="1919" height="1197" alt="inicio" src="https://github.com/user-attachments/assets/cef0e30b-9c80-4c13-906e-6f01f058420e" />
+
+
+
