@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Alta Agente</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+<div class="container mt-4" style="max-width: 550px;">
+    <div class="card shadow-sm">
+        <div class="card-header bg-success text-white">
+            <h5 class="mb-0">Nuevo Agente</h5>
+        </div>
+        <div class="card-body">
+            <form th:action="@{/altaAgente}" th:object="${agente}" method="post">
+                <div class="mb-3">
+                    <label class="form-label">Nombre</label>
+                    <input type="text" class="form-control" th:field="*{nombre}" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Apellidos</label>
+                    <input type="text" class="form-control" th:field="*{apellidos}" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Nº Colegiado</label>
+                    <input type="text" class="form-control" th:field="*{numColegiado}" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Comisión (%)</label>
+                    <input type="number" step="0.1" min="0" max="100" class="form-control" th:field="*{comision}" required>
+                </div>
+                <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-success">Guardar</button>
+                    <a href="/listadoAgentes" class="btn btn-secondary">Cancelar</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+</body>
+</html>

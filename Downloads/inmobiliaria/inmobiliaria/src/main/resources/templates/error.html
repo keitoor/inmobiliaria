@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Error</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        .caja {
+            background: white;
+            border-radius: 12px;
+            padding: 50px;
+            text-align: center;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            max-width: 450px;
+        }
+        .numero { font-size: 70px; font-weight: bold; color: #dc3545; }
+    </style>
+</head>
+<body>
+<div class="caja">
+    <div class="numero" th:text="${status}">404</div>
+    <h4 th:text="${error}">Página no encontrada</h4>
+    <p class="text-muted" th:text="${message}">Ha ocurrido un error inesperado.</p>
+    <a href="/inicio" class="btn btn-primary mt-3">Volver al inicio</a>
+</div>
+</body>
+</html>
